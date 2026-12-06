@@ -13,7 +13,7 @@ function removeMatchingPattern(dir, pattern) {
 }
 
 // Usage: Remove all .class files
-removeMatchingPattern('./', /\.class$/);  
+// removeMatchingPattern('./', /\.class$/);  
 
 
 
@@ -44,5 +44,5 @@ function countFilesByExtension(dir, extension) {
 }
 
 
-const totalClassFiles = countFilesByExtension('java', 'java');
+const totalClassFiles = countFilesByExtension('python', 'py');
 console.log(`Total .java files: ${totalClassFiles}`);
