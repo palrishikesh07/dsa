@@ -9,7 +9,7 @@ class Solution:
                 max_sum = curr_sum
             if curr_sum < 0:
                 curr_sum = 0
-            
+                
         return max_sum
 
 sol = Solution()
